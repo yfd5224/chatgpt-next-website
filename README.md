@@ -1,3 +1,7 @@
+> [!NOTE]
+> This repository is an unofficial mirror of [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat).
+> 本仓库是 ChatGPTNextWeb/NextChat 的非官方镜像，说明见 [UPSTREAM.md](./UPSTREAM.md).
+
 <div align="center">
 
 <a href='https://nextchat.club'>
